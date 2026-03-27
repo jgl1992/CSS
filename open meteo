@@ -1,0 +1,33 @@
+html {
+  font-size: 12px;
+}
+body {
+  font-family: "Playwrite NZ", sans-serif;
+  font-weight: 400;
+}
+body.main
+  background-image: url("images/reality/2.png");
+  background-size: cover;
+  background-position: center;
+}
+.temperature-content {
+  display: flex;               
+  gap: 5rem;
+  align-content: center;
+}
+.temperature-content {
+  font-family: "Playwrite New Zealand", sans-serif;
+  font-weight: 600;          
+}
+
+.craft-page-layout {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: auto 1fr auto 1fr
+  gap: 1rem;
+}
+.craft-page-layout .header-block {
+  grid-column: 1 / -1;     
+  grid-row: 1;
+}
+
